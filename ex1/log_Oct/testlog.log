@@ -1,0 +1,16 @@
+2025-10-14 11:37:31,405 - ex1.DemoLog -INFO - Starting the application...
+2025-10-14 11:37:31,434 - ex1.DemoLog -WARN - This is a warning message
+2025-10-14 11:37:31,436 - ex1.DemoLog -ERROR - This is an error message
+2025-10-14 11:37:31,438 - ex1.DemoLog -INFO - Application finished successfully.
+2025-10-14 11:40:05,803 - ex1.DemoLog -INFO - Starting the application...
+2025-10-14 11:40:05,869 - ex1.DemoLog -WARN - This is a warning message
+2025-10-14 11:40:05,869 - ex1.DemoLog -ERROR - This is an error message
+2025-10-14 11:40:05,869 - ex1.DemoLog -INFO - Application finished successfully.
+2025-10-14 11:41:27,945 - ex1.DemoLog -INFO - Starting the application...
+2025-10-14 11:41:28,023 - ex1.DemoLog -WARN - This is a warning message
+2025-10-14 11:41:28,044 - ex1.DemoLog -ERROR - This is an error message
+2025-10-14 11:41:28,046 - ex1.DemoLog -INFO - Application finished successfully.
+2025-10-14 11:43:04,082 - ex1.DemoLog -INFO - Starting the application...
+2025-10-14 11:43:04,120 - ex1.DemoLog -WARN - This is a warning message
+2025-10-14 11:43:04,120 - ex1.DemoLog -ERROR - This is an error message
+2025-10-14 11:43:04,120 - ex1.DemoLog -INFO - Application finished successfully.

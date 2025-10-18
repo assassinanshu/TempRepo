@@ -1,0 +1,16 @@
+2025-10-14 11:37:31,405 [main] INFO ex1.DemoLog - Starting the application...
+2025-10-14 11:37:31,434 [main] WARN ex1.DemoLog - This is a warning message
+2025-10-14 11:37:31,436 [main] ERROR ex1.DemoLog - This is an error message
+2025-10-14 11:37:31,438 [main] INFO ex1.DemoLog - Application finished successfully.
+2025-10-14 11:40:05,803 [main] INFO ex1.DemoLog - Starting the application...
+2025-10-14 11:40:05,869 [main] WARN ex1.DemoLog - This is a warning message
+2025-10-14 11:40:05,869 [main] ERROR ex1.DemoLog - This is an error message
+2025-10-14 11:40:05,869 [main] INFO ex1.DemoLog - Application finished successfully.
+2025-10-14 11:41:27,945 [main] INFO ex1.DemoLog - Starting the application...
+2025-10-14 11:41:28,023 [main] WARN ex1.DemoLog - This is a warning message
+2025-10-14 11:41:28,044 [main] ERROR ex1.DemoLog - This is an error message
+2025-10-14 11:41:28,046 [main] INFO ex1.DemoLog - Application finished successfully.
+2025-10-14 11:43:04,082 [main] INFO ex1.DemoLog - Starting the application...
+2025-10-14 11:43:04,120 [main] WARN ex1.DemoLog - This is a warning message
+2025-10-14 11:43:04,120 [main] ERROR ex1.DemoLog - This is an error message
+2025-10-14 11:43:04,120 [main] INFO ex1.DemoLog - Application finished successfully.
